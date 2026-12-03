@@ -1,0 +1,58 @@
+title: Within Earshot
+date: 2026-12-03
+tag: Sound
+hue: 318
+summary: Ludwig Göransson scored Ryan Coogler's X-Files pilot, and none of it has been released. On Sinners he put the music in a character's hands, where everyone in the scene could hear it. Carried into the pilot, that would give two FBI agents a kind of evidence the original show seldom gave Mulder and Scully.
+---
+Miles Caton learned slide guitar in three months. He took lessons before *Sinners* began shooting, and when his character, Sammie, plays a song for Stack in a car, the take in the film is Caton playing it there, live, with Michael B. Jordan in the car as Stack. Ludwig Göransson, who composed the score, told Lou Thomas at the [BFI](https://bfi.org.uk/interviews/were-recreating-devils-music-composer-ludwig-goransson-sinners) that Jordan's face in the scene shows "a genuine real reaction."
+
+Hulu gave Ryan Coogler's X-Files pilot a series order on October 13. The statement from the founders of Proximity Media, carried by [TheWrap](https://www.thewrap.com/media-platforms/tv/ryan-coogler-x-files-ordered-to-series-hulu/), said their fellow co-founder Göransson had contributed the pilot's score. I have found no footage or music from the pilot in release, and no composer has been named for the episodes that follow. There is nothing to review. There is Göransson's own description of how he works when Coogler directs, and there is Mark Snow's description of how the original series got its music.
+
+## A cassette at the mix
+
+Mark Snow made the show's music at home on a Synclavier, and [Music Without an Address](https://mulderitsme.net/blog/mark-snow.html) argues that its force came from having no visible player. Snow told [Sound on Sound](https://www.soundonsound.com/people/mark-snow-scoring-x-files) in 1997 that his mix went onto a timecoded digital tape, and then "we just drop the cassette into another machine at the mixing stage." Chris Carter had started him off, the magazine reported, with a temp reel: a copy of the pilot laid with music from other sources.
+
+Underscore added at the mix is music the people in the story cannot hear. Mulder and Scully stand over a body and argue about what killed it, and a low pad under the scene has already told the viewer that something did. In Scully's world the morgue was silent. By default the audience's dread and the agents' evidence traveled by separate routes, and her skepticism was aimed at what Mulder said. Nothing required her to answer what we were hearing.
+
+The show did break its own default. In *Beyond the Sea* the condemned killer Luther Lee Boggs sings the song from Scully's parents' wedding as she leaves the room, and for one hour the uncanny thing is a tune she heard herself and has to explain. In *Home* the Peacock brothers drive to a double killing with a crooner's ballad on a Cadillac's radio. Each was built for a single episode, and the pads were back under the next one. Coogler's practice on *Sinners* would make that kind of scene the weekly starting point.
+
+## Sammie's guitar
+
+Göransson calls *Sinners* his "most personal score," and the reason he gives is physical.
+
+> "I wrote everything on that guitar that you see in the film."
+
+Göransson's father, a blues guitarist, was his guitar teacher. The film's music starts as the sound of an object one character carries through the frame, and when the score grows past what six strings can do, the ear still traces it to Sammie's hands. Near the end Buddy Guy appears and plays the guitar Sammie had. Coogler's brief, as Göransson recalls it, began with a complaint about the surviving recordings of the 1920s and 1930s. They are slightly pitched up, with hiss behind them, and modern listeners have come to believe the music sounded like its damage. Coogler proposed giving the audience a glimpse of how it could have sounded.
+
+The cast heard it first. For the sequence in the middle of the film, where Sammie plays in a juke joint and the music runs back to Africa and forward to hip-hop, Göransson called Raphael Saadiq, and the two of them built the blues number "I Lied to You." Caton recorded it. Göransson and his producing partner, Serena McKinney, moved to New Orleans for three months while the film shot. He spent several weeks with casting, the choreographer and the camera department mapping how the camera would move, and rehearsed with extras. During the two days the sequence took to shoot, [Entertainment Weekly](https://www.aol.com/lifestyle/sinners-scene-breakdown-cast-crew-180000965.html) reported, he DJed live so the cast and the guest performers had something to dance to. Wunmi Mosaku told the magazine that Caton "sang the whole time."
+
+## A name on a drum
+
+*Black Panther*, seven years earlier, has no Sammie. Most of its music belongs to the score, and what it shares with *Sinners* is a theme that begins with a real player and reaches an actor before the camera does. Göransson flew to Dakar and joined the Senegalese singer Baaba Maal on his festival tour. On the road he fixed on the talking drum, which, he told Hugh Hart at [The Credits](https://www.motionpictures.org/2019/02/black-panthers-oscar-nominated-composer-on-his-global-collaboration/), players traditionally used to "send messages to all the villagers." He asked one of Maal's musicians, Massamba Diop, how he would play the name T'Challa on it. Six talking drum players recorded the pattern Diop gave him, and it became one of the character's themes. A hero's motif is ordinarily an abstraction laid over the picture. This one is a word, sounded on a drum that was built to carry words to people who would understand them.
+
+The villain's music reached its actor early. Göransson put the fula flute player Amadou Ba in a recording booth, told him about Killmonger, and recorded him screaming the character's name into the flute. He voice-mailed the result to Coogler, who forwarded it to Jordan while Jordan prepared for the role. The first cut Göransson saw ran four hours and "had no temp music because Ryan doesn't use temp music." Carter's pilot went to its composer already wearing someone else's score. *Black Panther* went to its composer bare, with some of the music already in an actor's head.
+
+## Opening night
+
+EW's Nick Romano describes Sammie's song in the juke sequence as so transcendent that it "summons the spirits of the past and future." He calls the sequence the crux of the film, because Sammie's music is what catches the attention of the vampire Remmick. The plot turns on the way Göransson and Coogler work. The monster comes because he heard a performance. So did everybody else in the building. The supernatural event has a cause the witnesses could name and a young man holding the thing that made it. Göransson says the blues of that era "was considered the devil's music," and the film takes the charge seriously enough to send something to the door.
+
+## Deadwyler and Patel
+
+Suppose the pilot was made the way *Sinners* was. Three things have been running together here: music the characters can hear, music played live on the set, and themes built from a real player's sound. The hypothesis needs only the first, music inside the scene and within earshot of the agents. The dread would then come from something in the room with them: a singer, a radio, a hymn through a wall, a tune a witness cannot stop humming. The agents Danielle Deadwyler and Himesh Patel play would be able to hear it, and that changes what they can argue about. Scully often doubted events nobody could reproduce, reported by one frightened witness or by her partner. An agent who was in the room when the music started, along with the congregation, has no standing to doubt that it sounded. She has to argue about what it did, and whether the man with the guitar is a cause, a victim or a coincidence.
+
+Horror with a source also has a suspect. Snow's pads seemed to come from the walls and the ventilation, and nobody takes a statement from a wall. A song points at its singer, and an investigation that begins there is a different kind of case: somebody has to be interviewed, and the interview may have to be about what he was playing. The viewer loses the private warning the old score supplied, because a sound the characters can hear tells the audience nothing the room does not know.
+
+## The second episode
+
+The argument rests on two features by one director. *Black Panther* also has a 94-piece orchestra recorded at Abbey Road, which no Wakandan is playing, so the method has never meant source music alone. Nothing public says the pilot puts a single note inside a scene. Göransson gave *Sinners* three months on location, and a pilot may not have bought that much of him. Hulu has not said who scores the second episode. Weekly television tends to push music to the end of the line, where Snow's cassette sat, and a series could keep the pilot's themes while losing the way they were made.
+
+One detail would settle a good deal of it. Jordan, quoted in the BFI interview, said he had not been on another set "where we filmed to the actual music." None of the announcements says whether Deadwyler and Patel filmed to theirs.
+
+Sources:
+- [BFI: "We're recreating the devil's music": composer Ludwig Göransson on Sinners (Lou Thomas, 15 April 2025)](https://bfi.org.uk/interviews/were-recreating-devils-music-composer-ludwig-goransson-sinners)
+- [TheWrap: Ryan Coogler's 'X-Files' Pilot Picked Up to Series at Hulu](https://www.thewrap.com/media-platforms/tv/ryan-coogler-x-files-ordered-to-series-hulu/)
+- [Mark Snow: Scoring The X-Files (Sound on Sound, February 1997)](https://www.soundonsound.com/people/mark-snow-scoring-x-files)
+- [The Credits (Motion Picture Association): Black Panther's Oscar-Nominated Composer on his Global Collaboration (Hugh Hart, February 22, 2019)](https://www.motionpictures.org/2019/02/black-panthers-oscar-nominated-composer-on-his-global-collaboration/)
+- [Entertainment Weekly, via AOL: Sinners scene breakdown, the cast and crew on the juke joint sequence (Nick Romano, April 19, 2025)](https://www.aol.com/lifestyle/sinners-scene-breakdown-cast-crew-180000965.html)
+- [Zack Handlen, "Beyond the Sea / Gender Bender / Lazarus," The A.V. Club, July 18, 2008](https://www.avclub.com/the-x-files-beyond-the-sea-gender-bender-lazuru-1798204707)
+- [Paula Vitaris, "Morgan and Wong Return to The X-Files," Cinefantastique, October 1997 (reprinted at the TenThirteen Interviews Database)](https://www.eatthecorn.com/itw/1997/10/01/cinefantastique-4/)
